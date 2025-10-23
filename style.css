@@ -1,0 +1,15 @@
+*{
+    box-sizing: border-box;
+
+}
+body{
+    margin: 0;padding: 20px;
+}
+h1{
+    font-size: 4em;
+
+}
+p{
+    font-size: 2.5em;
+    white-space:pre-line;
+}
